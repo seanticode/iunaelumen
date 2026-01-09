@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<!-- saved from url=(0039)https://myspace.windows93.net/?id=66294 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	
+	<title>MYSPACE</title>
+	<meta name="description" content="A PLACE FOR FWIENDS">
+	<link rel="icon" type="image/png" href="https://myspace.windows93.net/favicon.png">
+	<meta property="og:og:title" content="MYSPACE">
+	<meta property="og:determiner" content="MY">
+	<meta property="og:type" content="website">
+	<meta property="og:description" content="A PLACE FOR FWIENDS">
+	<meta property="og:image" content="https://myspace.windows93.net/u/1/avatar.jpg">
+	<meta property="og:url" content="https://myspace.windows93.net/?id=66294">
+	<meta property="og:site_name" content="MYSPACE.WINDOWS93.NET">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">	
+	<link rel="stylesheet" href="./MYSPACE_files/style.css">
+	<script type="text/javascript" src="./MYSPACE_files/jquery.js.download"></script>
+</head>
+<body>
+	<div id="container" style="animation-name: none;">	<script>
+		function timeConverter(t) {     
+		    //var a = new Date(t * 1000);
+		    var a = new Date(parseInt(t));
+		    var today = new Date();
+		    var yesterday = new Date(Date.now() - 86400000);
+		    var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+		    var year = a.getFullYear();
+		    var month = months[a.getMonth()];
+		    var date = a.getDate();
+		    var hour = a.getHours();
+		    if (hour<10) {hour='0'+hour};
+		    var min = a.getMinutes();
+		    if (min<10) {min='0'+min};
+		    if (a.setHours(0,0,0,0) == today.setHours(0,0,0,0))
+		        return 'Today, ' + hour + ':' + min;
+		    else if (a.setHours(0,0,0,0) == yesterday.setHours(0,0,0,0))
+		        return 'Yesterday, ' + hour + ':' + min;
+		    else if (year == today.getFullYear())
+		        return date + ' ' + month + ', ' + hour + ':' + min;
+		    else
+		        return date + ' ' + month + ' ' + year + ', ' + hour + ':' + min;
+		}
+		function addStyleString(str) {
+		    var node = document.createElement('style');
+		    node.innerHTML = str;
+		    document.body.appendChild(node);
+		}	
+	</script>
+		<style>body {
+    background: url(https://i.pinimg.com/originals/6d/a3/c4/6da3c4228b17b9357ce6c3bd42a4c665.jpg);
+    color: #ffffff;
+}
+
+div#hSub {
+    text-align: center;
+    font-family: ui-monospace;
+    background-size: 50%;
+    mix-blend-mode: difference;
+    filter: drop-shadow(0px 0px 6px white);
+    background: #ffffff00;
+}
+}
+
+td {
+    background: url(https://i.gifer.com/5zoT.gif);
+    background-size: 221px;
+    background-position-y: center;
+    background-repeat: no-repeat;
+}
+
+h2#name {
+    text-align: center;
+    font-family: "Lucida Handwriting";
+    filter: drop-shadow(0px 0px 6px gold);
+}
+
+td.shortRight {
+    border-left: 2px #6778ff solid;
+    background: url(https://cdn.wallpapersafari.com/62/94/cLBFwK.gif);
+    background-position-x: center;
+    background-size: 350px;
+    text-align: center;
+    padding: 30px;
+    border-right: 2px #040825 solid;
+    border-top: 2px #a5bae9 solid;
+    border-bottom: 2px black solid;
+    filter: drop-shadow(0px 0px 10px gold);
+    border-radius: 50%;
+    font-family: "Gothic MS";
+    color: white;
+}
+
+/*Fwiend Removal*/
+	/*Variables*/
+		:root {
+			--userName: "iunaelumen";
+			--headerSize: small;
+			--contactBox: small;
+			--bodySize: 15px;
+		}
+	/*Removal where only font-size is an issue*/
+		#hSub > a[href*="list"]{
+				font-size:0;
+			}
+			#hSub > a[href*="list"] > span:after{
+				font-size:var(--headerSize);
+				content:"User Directory"
+			}
+		#hSub > a[href*="all"]{
+				font-size:0;
+			}
+			#hSub > a[href*="all"] > span:after{
+				font-size:var(--headerSize);
+				content:"My Friends"
+			}
+		#add{
+				font-size: 0;
+			}
+			#add:after{
+				font-size: var(--contactBox);
+				content:"Add to Friends";
+			}
+		#hUp > a.blinkYellow{
+				font-size:0;
+			}
+			#hUp > a.blinkYellow:after{
+				font-size:var(--headerSize);
+				content: "hot chicks near u!!!1!1";
+			}
+		#hUp > a[href*="all"] > span{
+				font-size:0;
+			}
+			#hUp > a[href*="all"] > span:after{
+				font-size:var(--headerSize);
+				content: "new familiars";
+			}
+	/*Removal where name string is an issue*/
+		#container > div.topRight > div.box.fwiends > div.rightHead > b{
+				font-size:0;
+			}
+			#container > div.topRight > div.box.fwiends > div.rightHead > b:after{
+				font-size:var(--bodySize);
+				content:var(--userName) "\'s hostages";
+			}
+		#container > div.topRight > div.box.fwiends > div.fwiendCounter > b{
+				font-size:0;
+			}
+			#container > div.topRight > div.box.fwiends > div.fwiendCounter > b:before{
+				font-size:var(--bodySize);
+				content:var(--userName) " has ";
+			}
+			#container > div.topRight > div.box.fwiends > div.fwiendCounter > b > span.fwiendCount{
+				font-size:var(--bodySize);
+			}
+			#container > div.topRight > div.box.fwiends > div.fwiendCounter > b:after{
+				font-size:var(--bodySize);
+				content:" friends.";
+			}
+		#viewFriends > b{
+				font-size:0;
+			}
+			#viewFriends > b:before{
+				font-size:var(--bodySize);
+				content:"View ";
+			}
+			#viewFriends > b > a{
+				font-size:var(--bodySize);
+			}
+			#viewFriends > b:after{
+				font-size:var(--bodySize);
+				content:" " var(--userName) "\'s Friends";
+			}
+
+
+div.rightHead {
+    color: #f2f2ff;
+    padding-left: 4px;
+    background: url(https://image.shutterstock.com/image-vector/panorama-texture-metal-gold-plating-260nw-1725183064.jpg);
+    background-size: 100%;
+    text-shadow: 0 0 4px #9e9e4b;
+    box-shadow: 0px 0px 6px yellow;
+}
+
+div#container {
+    background: url(https://s3.amazonaws.com/image.blingee.com/images14/content/output/2007/10/13/251928642_23203fff.gif?4)
+;
+    border: 2px #02023a solid;
+    border-radius: 30px;
+    background-attachment: fixed;
+    padding: 20px;
+    box-shadow: inset 0px 0px 14px 2px #000000;
+    -webkit-animation: fadeIn ease 2s;
+}
+
+div#header {
+    background: url(https://neontetrahome.files.wordpress.com/2018/10/tumblr_n843uj1cDa1rsy327o1_1280.gif?w=364);
+    background-position-y: center;
+    text-align: center;
+}
+
+.logo::after {
+    color: #fff;
+    content: "paradiso: dimension of the angels";
+    font-size: 15px;
+    font-weight: 800;
+    text-align: center;
+    font-family:  "Lucida Handwriting";
+    text-shadow: 0px 0px 4px #000000;  
+}
+
+a.logo {
+    color: #ffffff00;
+    text-decoration: none;
+}
+
+div#who {
+    image-rendering: pixelated;
+    filter: drop-shadow(0px 0px 6px white);
+}
+
+div#container {
+    position: relative;
+    top: 6px;
+}
+
+td {
+    background: url(https://i.gifer.com/5zoT.gif);
+    background-size: 223px;
+    background-position-y: center;
+    background-repeat: no-repeat;
+}
+
+
+div.box.blog {
+    background: url(https://lh3.googleusercontent.com/proxy/xWTakzGulOGUiMCyssRzFU8XawQ9jS_PGdzzA72HAcB6TBAIxbRjhW5uL6tyWtfJx49nT6pAQicb0TUUg67qGRYgxwFKSQQ7zsEwga7MXMr4nTHGV1J8lrciXW2qGaAGZx-0r9nSiiJUOGizfPc);
+    border: #b9a04b 10px groove;
+}
+
+div.url {
+    font-size: 0px;
+    background: url(http://cdn.lowgif.com/medium/e8397ebdd8439ae0-.gif);
+    background-size: 310px;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    color: transparent !important;
+    height: 256px;
+    width: 276px;
+    border: none;
+    box-shadow: none;
+    padding: 0 !important;
+    background-repeat: no-repeat;
+    z-index: 1000;
+    background-position-y: 50px;
+    filter: drop-shadow(0px 0px 6px white);
+}
+
+.blogs {
+    background: url(https://s3.amazonaws.com/image.blingee.com/images19/content/output/000/000/000/7a6/762514848_766392.gif?4);
+    background-size: cover;
+    background-position-y: center;
+    padding: 10px;
+    text-align: center;
+    border: 3px #4a95c3 outset;
+    filter: drop-shadow(2px 4px 6px black);
+    font-family: "Lucida Handwriting";
+    text-shadow: 2px 3px 3px #2c4982;
+}
+
+div#about {
+    background: url(https://res.cloudinary.com/greenhouse-fabrics/image/upload/t_zoom/B9487.jpg);
+    padding: 10px;
+    text-align: center;
+    font-family: auto;
+}
+
+#country{font-size:0 !important}
+            #country:after{
+                font-size: var(--bodySize);
+                content:"Paradiso";
+            }
+
+	h4{
+			font-size: 0;
+		}
+
+  #container > div.topRight > div.box.blurbs > div.rightHead > b{
+				font-size: 0;
+			}
+            #container > div.topRight > div.box.blurbs > div.rightHead > b:after{
+                font-size: var(--bodySize);
+                content:"My Wisdom and Delights";
+            }
+
+:root {
+			--cursor: url(https://cur.cursors-4u.net/cursors/cur-11/cur1031.cur), auto;
+		}
+	body {
+		cursor: var(--cursor) !important; 
+	}
+	a:-webkit-any-link {
+		cursor: var(--cursor) !important;
+	}
+	.avatar {
+		cursor: var(--cursor) !important;
+	}
+	#imgPreview img {
+		cursor: var(--cursor) !important;
+	}
+	#imgPreview {
+		cursor: var(--cursor) !important;
+	}	
+	button {
+		cursor: var(--cursor) !important;
+	}
+	button {
+		cursor: var(--cursor) !important;
+	}
+	input {
+		cursor: var(--cursor) !important;
+	}
+
+.player::before {
+    content: "";
+    display: block;
+    position: relative;
+    width: calc(40% -20px);
+    height: 350px;
+    max-width: 100%;
+    background-position: 0 0;
+    background-size: 100% 100%;
+    background-image: url(https://i.gifer.com/Y0CH.gif);
+}
+
+.player {
+    padding: 4px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #fff;
+    width: calc(100% - 10px );
+    border: 1px solid #000;
+    box-shadow: 0px 0px 14px #a5b3de;
+    font-family: auto;
+    text-align: center;
+    background-image: linear-gradient( 
+178deg
+ , #a3ecfb, #021d7d);
+    border: 3px #4c7aff groove;
+}
+
+div#footer {
+    font-size: 0;
+}
+
+div#footer:after {
+    content: "are u actually reading this? It is my duty to rule and protect creation from all beings that seek to destroy it. I am a manifestation of God\'s will. It is my duty to rule and protect creation from all beings that seek to destroy it. I am a manifestation of God\'s will. It is my duty to rule and protect creation from all beings that seek to destroy it. I am a manifestation of God\'s will. It is my duty to rule and protect creation from all beings that seek to destroy it.";
+    font-size: 20px;
+    padding: 15px;
+    font-family: auto;
+    color: white;
+    visibility: visible;
+    animation: 10s linear infinite;
+    transform: rotate(180deg);
+    left: -45px;
+    top: 10px;
+    writing-mode: vertical-rl;
+    position: absolute;
+}
+
+.topLeft:after {
+    margin: 4px 236px 36px -240px;
+    content: "";
+    white-space: pre-wrap;
+    display: block;
+    padding: 0px 69px 0px 0px;
+    height: 5009px;
+    width: 752px;
+    background-image: url(https://pngimg.com/uploads/eye/eye_PNG6185.png), url(https://66.media.tumblr.com/325ed571b38370955f21f49201af5181/tumblr_mu7kvqSGxr1spo3yuo1_500.gif), url(https://www.models-resource.com/resources/big_icons/13/12468.png);
+    background-repeat: no-repeat;
+    background-size: 350px, 360px, 360px;
+    background-position: 130px -40px, 400px 90px, 140px 150px;
+}
+
+div#about {
+    padding-bottom: 25px;
+    box-shadow: inset #000000d1 0px 0px 20px 0px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+div.rightHead {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    text-align: center;
+    font-family: "Copperplate Gothic";
+}</style>
+	<style>
+		#header{all: unset;font-family: Arial;font-size: 15px;background: #003399;color: #fff;position: fixed;width: calc( 100% - 15px );height: 22px;padding: 5px;left: 0px;top: 0px;margin-bottom: 40px;border-bottom: 1px solid black;padding-left: 10px;padding-top: 6px;overflow: hidden;z-index: 300;}
+		#hSub { all: unset; font-family: Arial;font-size: 15px;background: #6699cc;font-size: small;margin: 0px;padding: 5px; padding-top: 5px; padding-left: 5px;padding-left: 10px;padding-top: 4px;position: fixed;left: 0;top: 34px;width: calc(100% - 15px );color: #000;height: 15px;z-index: 300;}
+		@media only screen and (max-width:768px){#header{height:51px}#hSub{top:63px}#hUp{float:left;left:0;font-size:small;position:fixed;top:35px}.sep{display:none}.topLeft{margin-top:30px}}
+	</style>
+	<div id="header">
+	<a class="logo" href="https://myspace.windows93.net/?id=1" style=""><b><span style="padding-top: 2px; position: absolute;">myspace.windows93.net</span></b></a>
+	<span id="hUp" style="float:right;margin-right: 5px;margin-top: 3px;font-size: small;"><a href="https://myspace.windows93.net/signup.php">SignUp</a><a href="https://myspace.windows93.net/login.php">Login</a></span>	</div>
+	<div id="hSub">
+		<a href="https://myspace.windows93.net/?id=1">Home</a>  | <a href="https://myspace.windows93.net/list.php">All <span class="sep">Fwiends</span></a> | <a href="https://myspace.windows93.net/random.php">Rand<span class="sep">om</span></a> | <a href="https://myspace.windows93.net/online.php">Online</a> | <a href="https://myspace.windows93.net/music.php">Music</a>   <span class="sep">| <a href="https://myspace.windows93.net/blog.php">Blog</a> </span> | <a href="https://myspace.windows93.net/search.php">Search</a>
+	</div>	<div class="topLeft" style="animation-name: none;">
+		<div><h2 class="uName" id="name">iunaelumen</h2></div>
+		<table class="short">
+			<tbody><tr>	
+				<td>
+					<img src="./MYSPACE_files/avatar.jpg" class="avatar" id="avatar">	
+						
+				</td>
+				<td class="shortRight">
+					<div>"<span id="credo">ur local messenger</span>"</div><br>
+					<div id="gender">Gender Questioning</div>
+					<div><span id="age">101</span> years old</div>
+					<div id="country">Interzone</div>
+					<div id="online" style="display:none;margin-top:10px;"><img src="./MYSPACE_files/online.gif"></div>
+					<div style="font-size:small;margin-top:10px;">Last Login:<br><span id="lastLogin">13/04/2021</span></div>
+				</td>
+			</tr>
+		</tbody></table>
+		<div class="boxInfo box">
+			<div class="boxHead"><b>Contacting <span class="uName">iunaelumen</span></b></div>
+			<a href="https://myspace.windows93.net/send.php?id=66294"><div class="boxButton" id="sMsg">Send Message</div></a>
+			<a href="https://myspace.windows93.net/report.php?id=66294"><div class="boxButton" id="report">Report</div></a>
+			<a href="https://myspace.windows93.net/invitation.php?id=66294"><div class="boxButton" id="add">Add to fwiends</div></a>
+			<a href="https://myspace.windows93.net/blokc.php?id=66294"><div class="boxButton" id="block">Block</div></a>
+		</div>
+		<div class="url box">
+			<div><b>MySpace URL:</b></div>
+			<div><a style="color:#000;text-decoration:none;" href="https://myspace.windows93.net/?id=66294">https://myspace.windows93.net/?id=66294</a></div>
+		</div>
+		<div class="player box"><div class="songName"><b>Song:</b> <span class="songTitle">Three 6 Kawaii - Girl Squat On My Face
+</span><a href="https://myspace.windows93.net/u/66294/audio.mp3?v=1767950340" download="Three 6 Kawaii - Girl Squat On My Face.mp3"><img style="height: 15px; float: right; padding-right: 2px;" src="./MYSPACE_files/download.svg"></a></div><audio controls="" autoplay="" src="u/66294/audio.mp3?v=1767950340" controlslist="nodownload"></audio></div>	
+	</div>
+	<div class="topRight" style="animation-name: none;">
+		<div class="extended box"><h3><span class="uName">iunaelumen</span> is in your extended network</h3></div>
+				<div class="box blurbs">
+		<div class="blogs"><div><b>iunaelumen's Latest Blog Entry</b></div><div>persona 3: choices were made [<a href="https://myspace.windows93.net/blog.php?id=66294&amp;b=8">view more</a>]</div><div>i cant [<a href="https://myspace.windows93.net/blog.php?id=66294&amp;b=7">view more</a>]</div><div>pi = friends [<a href="https://myspace.windows93.net/blog.php?id=66294&amp;b=6">view more</a>]</div><div>CALLING ALL PERSONA 3 FANS [<a href="https://myspace.windows93.net/blog.php?id=66294&amp;b=5">view more</a>]</div><div>confession [<a href="https://myspace.windows93.net/blog.php?id=66294&amp;b=4">view more</a>]</div></div>			<div class="rightHead"><b><span class="uName">iunaelumen</span>'s blurbs</b></div>
+			<h4>About me:</h4>
+			<div id="about"><h2>(page in progress)<br>
+IM NOT DONE YET!!11!!1!<br>
+look at this instead<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/161740478_911355146076070_7560474900448574824_n.jpg"></div><br>
+<div><img loading="lazy" style="max-width:100%;" src="https://mvc.squarewave.cloud/[style].png"></div></h2>
+<p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/d7iarnr-f05551e2-e589-472b-9b2b-526394eb5fb1.gif"></div><br>
++<br>
+he/him and filipino<br>
++<br>
+my last acc was trash so i needed to improvise<br>
++<br>
+as u can see i really like blue<br>
++<br>
+im a virgo if that matters<br>
++<br>
+a minor. that's it.<br>
+꧁∙∙∙∙∙·▫▫ᵒᴼᵒ▫ₒₒ▫ᵒᴼᵒ▫ₒₒ▫꧁꧂▫ₒₒ▫ᵒᴼᵒ▫ₒₒ▫ᵒᴼᵒ▫▫·∙∙∙∙∙꧂<br>
+VIDEO GAMES I LIKE<br>
+&gt; final fantasy ix and vii<br>
+&gt; kingdom hearts (i actually hate the story but go off)<br>
+&gt; bayonetta (dont look into it)<br>
+&gt; persona 3 or literally anything smt<br>
+&gt; resident evil (im bad at it lol)<br>
+&gt; astral chain<br>
+&gt; pokemon (especially sun and moon)<br>
+&gt; sword art online <em>cough cough</em> integral factor <em>cough cough</em><br>
+━◦○◦━◦○◦━◦○◦━◦○◦━◦○◦━◦○◦━<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/WEOA.gif"></div><br>
+━◦○◦━◦○◦━◦○◦━◦○◦━◦○◦━◦○◦━<br>
+ARTISTS I LISTEN TO<br>
+&gt; 100 gecs<br>
+&gt; SOPHIE &lt;3<br>
+&gt; bjork<br>
+&gt; slayyyter<br>
+&gt; pussy riot<br>
+&gt; that kid<br>
+&gt; shygirl (u can tell im closeted)<br>
+&gt; playboi carti (prod. adrian cuz wlr was trash)<br>
+&gt; arca<br>
+&gt; charli xcx<br>
+&gt; ayesha erotica (i like to separate the art from the artist)<br>
+&gt; yeule<br>
+&gt; dorian electra<br>
+&gt; hyperpop in general<br>
+&gt; sewerslvt<br>
+&gt; yaeji<br>
+&gt; aphex twin (or anything with intelligent beats)<br>
+&gt; NICKI MINAJ IS THE QUEEN OF RAP- fka twigs<br>
+and the list goes on... and on and i should stop adding more<br>
++<br>
+KPOP STAN LIST oops<br>
+&gt; loona (i dont have a bias cuz theyre all queens but chuu is my ult)<br>
+&gt; cravity<br>
+&gt; twice<br>
+&gt; a.c.e<br>
+&gt; red velvet<br>
+&gt; blackpink<br>
+&gt; ikon (actually stopped stanning them but im still gonna put this in lol)<br>
+&gt; everglow<br>
+&gt; rocket punch<br>
+&gt; no i can't stan nct it's so complicated<br>
+&gt; itzy<br>
++<br>
+suddenly stopped watching anime so there's no anime section but uh i did watch rwby and devilman crybaby<br>
++<br>
+i love cats. i just dont show it that much.<br>
++<br>
+i don't know my sexuality nor gender but if y'all have dni lists with this particular issue, pls don't ignore me i love u<br>
++<br>
+weird flex: i knew play date by melanie martinez before everyone started blasting it everywhere<br>
+bye xx<br>
+꧁∙∙∙∙∙·▫▫ᵒᴼᵒ▫ₒₒ▫ᵒᴼᵒ▫ₒₒ▫꧁꧂▫ₒₒ▫ᵒᴼᵒ▫ₒₒ▫ᵒᴼᵒ▫▫·∙∙∙∙∙꧂<br>
+ps: if u happen to see urself in my tops, it's either i love u and what u do OR u just have blue in ur profile pic. shawty can be both ahaha <div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/621.png"></div></p></div>
+			<h4>Who I'd like to meet:</h4>
+			<div id="who">
+				<p>interact if ur a persona fan (cuz persona fans are so sexy) and i-incineroar<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/1200px-727Incineroar.png"></div></p>
+<p>dont fucking interact if:<br>
+&gt; ur just gonna say mean/creepy shit to me and others cuz i swear<br>
+&gt; ur gonna be political. i don't want politics in my household. i just wanna get along</p>
+<p>u can interact, no matter what u are or what u do. just don't do these on my page. u can still drop foots pics tho :smiling_imp:</p>			</div>	
+		</div>
+		<div class="box fwiends">
+			<div class="rightHead"><b><span class="uName">iunaelumen</span>'s Fwiends Space</b></div>
+			<div class="fwiendCounter"><b><span class="uName">iunaelumen</span> has <span class="fwiendCount">413</span> fwiends.</b></div>	
+			<div id="top">
+			<a href="https://myspace.windows93.net/?id=44601"><div class="fwiendFace"><b>_cyberzero</b><img src="./MYSPACE_files/avatar(1).jpg"></div></a><a href="https://myspace.windows93.net/?id=25270"><div class="fwiendFace"><b>luciowole</b><img src="./MYSPACE_files/avatar(2).jpg"></div></a><a href="https://myspace.windows93.net/?id=56325"><div class="fwiendFace"><b>an.gelicblue</b><img src="./MYSPACE_files/avatar(3).jpg"></div></a><a href="https://myspace.windows93.net/?id=68738"><div class="fwiendFace"><b>Lavender♡Angel</b><img src="./MYSPACE_files/avatar(4).jpg"></div></a><a href="https://myspace.windows93.net/?id=44788"><div class="fwiendFace"><b>gh0stcr1es</b><img src="./MYSPACE_files/avatar(5).jpg"></div></a><a href="https://myspace.windows93.net/?id=68083"><div class="fwiendFace"><b>unhappyrefrain</b><img src="./MYSPACE_files/avatar(6).jpg"></div></a><a href="https://myspace.windows93.net/?id=2951"><div class="fwiendFace"><b>zoe</b><img src="./MYSPACE_files/avatar(7).jpg"></div></a><a href="https://myspace.windows93.net/?id=70025"><div class="fwiendFace"><b>Trisha Paytas</b><img src="./MYSPACE_files/avatar(8).jpg"></div></a>			</div>
+			<div id="viewFriends"><b>View <a href="https://myspace.windows93.net/all.php?id=66294">All</a> <span class="uName">iunaelumen</span>'s Fwiends</b></div>
+		</div>
+		<div class="box comments">		
+			<div style="margin-bottom:20px;">Please <a href="https://myspace.windows93.net/login.php">login</a> to leave a comment. </div><div class="boxHead"><b>Comments</b></div>	
+			<table id="userWall">
+				<tbody><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=51627"><div><b>lucyitswd</b></div><img src="./MYSPACE_files/avatar(9).jpg"></a></td><td class="tableRight"><div><b class="date">13 Apr 2021, 00:36</b></div><div><p>HIII WAA<br>
+TYSM FOR THE ADD<br>
+I LOVE YOUR PAGE SMSM AAA</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=35328"><div><b>Akmar</b></div><img src="./MYSPACE_files/avatar(10).jpg"></a></td><td class="tableRight"><div><b class="date">29 Mar 2021, 10:15</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/tenor-3.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=45243"><div><b>yuuki mishima</b></div><img src="./MYSPACE_files/avatar(11).jpg"></a></td><td class="tableRight"><div><b class="date">29 Mar 2021, 12:48</b></div><div><p>hi m back ur page is so hot persona fans r so hot ily</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=13451"><div><b>lucia</b></div><img src="./MYSPACE_files/avatar(12).jpg"></a></td><td class="tableRight"><div><b class="date">28 Mar 2021, 06:58</b></div><div><p>u can see if a persona has a heart item by looking at their status screen and seeing if they have a pink heart on it. what it means is when the persona learns all of its skills, it will give you a certain item, a lot of them being super duper good. messiah in particular can give you the best armour and shoes in the game, for humans, aigis, and koromaru, or the omnipotent orb, which nulls all attacks except almighty. super good stuff</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=13451"><div><b>lucia</b></div><img src="./MYSPACE_files/avatar(12).jpg"></a></td><td class="tableRight"><div><b class="date">27 Mar 2021, 19:54</b></div><div><p>glad to hear it went well. if you got the heart item for messiah, definitely level him up and see what you get. every so often i get super lucky and get an omnipotent orb drop from him</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">27 Mar 2021, 15:11</b></div><div><p>Not funny. I didn't laugh. Your joke is so bad I would have preferred the joke went over my head and you gave up re-telling me the joke. To be honest this is a horrible attempt at trying to get a laugh out of me. Not a chuckle, not a hehe, not even a subtle burst of air out of my esophagus. Science says before you laugh your brain preps your face muscles but I didn't even feel the slightest twitch. 0/10 this joke is so bad I can't believe anyone legally allowed you to be creative at all.</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">27 Mar 2021, 13:24</b></div><div><p>the fuck u saying to me bitch</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">27 Mar 2021, 13:15</b></div><div><p>omg u know me so well! 💞 at least i know my sexuality unlike ur closeted ass 😱😍 how's ur search history luv 🤔😋</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">27 Mar 2021, 13:01</b></div><div><p>hey dumb whore &lt;3 heard that u fuck with tiger guys like kuga from running man 😊 is that true sweetie 🥺<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/Kuga.webp"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=10993"><div><b>trashieweeb</b></div><img src="./MYSPACE_files/avatar(14).jpg"></a></td><td class="tableRight"><div><b class="date">22 Mar 2021, 22:21</b></div><div><p>in love with your page bestie<br>
+love ur music and game taste<br>
+ty for accepting my friend req B)</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68738"><div><b>Lavender♡Angel</b></div><img src="./MYSPACE_files/avatar(4).jpg"></a></td><td class="tableRight"><div><b class="date">23 Mar 2021, 00:05</b></div><div><p>ur page is literally so cool iM????u r super swag (☞ﾟヮﾟ)☞</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=70025"><div><b>Trisha Paytas</b></div><img src="./MYSPACE_files/avatar(8).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 23:56</b></div><div><p>You're so cute best fran</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69003"><div><b>enimuchan</b></div><img src="./MYSPACE_files/avatar(15).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 21:15</b></div><div><p>ok, but like the css is v pog</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=27027"><div><b>neebs</b></div><img src="./MYSPACE_files/avatar(16).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 21:07</b></div><div><p>ur page is awesome!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 20:30</b></div><div><p>well<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/fr3nm4yob9r41.png"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=66294"><div><b>iunaelumen</b></div><img src="./MYSPACE_files/avatar(17).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 20:28</b></div><div><p>i dont accept cheese sticks dumbass</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 20:22</b></div><div><p>heard u accept foot pics<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/3hr7n9p6svn41.jpg"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 20:08</b></div><div><p>wanna fuck later 😳 jkjk... unless...<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/EVmKG2OWAAEj3vJ.jpg"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=6558"><div><b>aaaaaaa</b></div><img src="./MYSPACE_files/avatar(18).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 16:06</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/t.png"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=7685"><div><b>Purple</b></div><img src="./MYSPACE_files/avatar(19).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 16:15</b></div><div><p>Thank you for the add!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">20 Mar 2021, 14:28</b></div><div><p>ugly page &lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=69646"><div><b>samsara</b></div><img src="./MYSPACE_files/avatar(13).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 21:54</b></div><div><p>i am you</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=64335"><div><b>neowise</b></div><img src="./MYSPACE_files/avatar(20).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 21:09</b></div><div><p>thx 4 the add.ur page gorgeous&lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68850"><div><b>AshLikesStrawberries</b></div><img src="./MYSPACE_files/avatar(21).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 19:46</b></div><div><p>hell yeah lmao</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=5490"><div><b>papperboy3498</b></div><img src="./MYSPACE_files/avatar(22).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 19:37</b></div><div><p>I'm genuinely surprised that I'm not the only person on myspace with an SMT pfp</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68850"><div><b>AshLikesStrawberries</b></div><img src="./MYSPACE_files/avatar(21).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 19:29</b></div><div><p>you're really swag <em>lip bite</em></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68874"><div><b>eat</b></div><img src="./MYSPACE_files/avatar(23).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 19:25</b></div><div><p>thankz for the add, ur page is really cool!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68850"><div><b>AshLikesStrawberries</b></div><img src="./MYSPACE_files/avatar(21).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 19:17</b></div><div><p>idk how to reply to ur comment but i dont want to be rude so um your page is really pretty&lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=5519"><div><b>turanksulol</b></div><img src="./MYSPACE_files/avatar(24).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 18:44</b></div><div><p>wait why on the dni list</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=5519"><div><b>turanksulol</b></div><img src="./MYSPACE_files/avatar(24).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 18:37</b></div><div><p>i'm going to say a shitty pun you've never heard before</p>
+<p>because it is written</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=262"><div><b>Justin Bieber</b></div><img src="./MYSPACE_files/avatar(25).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 17:37</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/avatar(25).jpg"></div><br>
+retard weeb</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=66564"><div><b>claydogteeth</b></div><img src="./MYSPACE_files/avatar(26).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 09:36</b></div><div><p>ty 4 the add yr page is so cool :oo</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=56691"><div><b>parm</b></div><img src="./MYSPACE_files/avatar(27).jpg"></a></td><td class="tableRight"><div><b class="date">19 Mar 2021, 09:19</b></div><div><p>hey this is coolio thanks for the add :o</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68187"><div><b>Tank</b></div><img src="./MYSPACE_files/avatar(28).jpg"></a></td><td class="tableRight"><div><b class="date">18 Mar 2021, 21:29</b></div><div><p>impossible</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68083"><div><b>unhappyrefrain</b></div><img src="./MYSPACE_files/avatar(6).jpg"></a></td><td class="tableRight"><div><b class="date">18 Mar 2021, 09:17</b></div><div><p>thx for the add !! ur page is rlly cool &amp; i love p3 too :D</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68200"><div><b>sosacity</b></div><img src="./MYSPACE_files/avatar(29).jpg"></a></td><td class="tableRight"><div><b class="date">18 Mar 2021, 09:04</b></div><div><p>ur page is so cool bruh- thanks 4 the comment</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68738"><div><b>Lavender♡Angel</b></div><img src="./MYSPACE_files/avatar(4).jpg"></a></td><td class="tableRight"><div><b class="date">17 Mar 2021, 22:52</b></div><div><p>HOLY MOLY UR PAGE IS SO PRETTY</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=52387"><div><b>Tendou_steponme</b></div><img src="./MYSPACE_files/avatar(30).jpg"></a></td><td class="tableRight"><div><b class="date">17 Mar 2021, 22:57</b></div><div><p>Thx 4 the add!! Your page is cool af &lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=50865"><div><b>sincerely yours</b></div><img src="./MYSPACE_files/avatar(31).jpg"></a></td><td class="tableRight"><div><b class="date">18 Mar 2021, 00:29</b></div><div><p>oh, this is a nice place,,,, i quite like it,,, </p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=66294"><div><b>iunaelumen</b></div><img src="./MYSPACE_files/avatar(17).jpg"></a></td><td class="tableRight"><div><b class="date">17 Mar 2021, 13:40</b></div><div><p>i'm literally a minor and i play bayonetta. i think it's wrong, considering the fact that i lack parental supervision over the things i do in the internet. i'm still gonna play it tho. the reason i told everyone to "not look into it" is to not judge me for what type of media i consume relative to my age. i hate being told "you're too young for this" blah blah blah</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=1962"><div><b>Tyler</b></div><img src="./MYSPACE_files/avatar(32).jpg"></a></td><td class="tableRight"><div><b class="date">17 Mar 2021, 13:18</b></div><div><p>What do you mean by “don’t look into it” when talking about bayoneta? </p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=49288"><div><b>anime_b1tch</b></div><img src="./MYSPACE_files/avatar(33).jpg"></a></td><td class="tableRight"><div><b class="date">17 Mar 2021, 10:49</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/thanks4theadd_2.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=67750"><div><b>Glamrock Chica!</b></div><img src="./MYSPACE_files/avatar(34).jpg"></a></td><td class="tableRight"><div><b class="date">16 Mar 2021, 22:01</b></div><div><p>ty 4 addin me!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=44895"><div><b>ollie</b></div><img src="./MYSPACE_files/avatar(35).jpg"></a></td><td class="tableRight"><div><b class="date">16 Mar 2021, 21:46</b></div><div><p>you have such a pretty page &lt;3!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=56323"><div><b>daisyxxlatte</b></div><img src="./MYSPACE_files/avatar(36).jpg"></a></td><td class="tableRight"><div><b class="date">16 Mar 2021, 19:15</b></div><div><p>My gawd. Your page is like the song Visions of Gideon was a garden. So beautiful.<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/86f8570be8cc5094d9f67fc849057558.jpg"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=66294"><div><b>iunaelumen</b></div><img src="./MYSPACE_files/avatar(17).jpg"></a></td><td class="tableRight"><div><b class="date">16 Mar 2021, 17:56</b></div><div><p>if someone doesnt make a persona 3 themed page, then i will</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68196"><div><b>kodzuken</b></div><img src="./MYSPACE_files/avatar(37).jpg"></a></td><td class="tableRight"><div><b class="date">16 Mar 2021, 04:32</b></div><div><p>thanks for the add your page is so swag!!! ive been meaning to play p3 forever hopefully ill actually get around to it this year^^</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=66605"><div><b>Sava</b></div><img src="./MYSPACE_files/avatar(38).jpg"></a></td><td class="tableRight"><div><b class="date">16 Mar 2021, 08:28</b></div><div><p>nothing my dear</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=1540"><div><b>CreepypastaEmperor</b></div><img src="./MYSPACE_files/avatar(39).jpg"></a></td><td class="tableRight"><div><b class="date">15 Mar 2021, 20:08</b></div><div><p>I suppose I appreciate the add.</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68177"><div><b>Soysauxce</b></div><img src="./MYSPACE_files/avatar(40).jpg"></a></td><td class="tableRight"><div><b class="date">15 Mar 2021, 01:13</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/Thanks-For-The-Add-Heart-Glitter.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=7399"><div><b>well</b></div><img src="./MYSPACE_files/avatar(41).jpg"></a></td><td class="tableRight"><div><b class="date">15 Mar 2021, 12:25</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/bBsj1MB.png"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=64459"><div><b>karwl</b></div><img src="./MYSPACE_files/avatar(42).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 22:01</b></div><div><p>hey, Joey here, thank you for the add</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=23833"><div><b>:(</b></div><img src="./MYSPACE_files/avatar(43).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 21:14</b></div><div><p>UGH WHY U GOTTA FLEX LIKE THAT /S IMMA FLEX BAC IK MY SEXUALITY AND GENDER /S IHUJRNGT BUT HIHIHIHIH OOMGIUWHFHYR YE SBLUE SUPREMACY UR PAGE LKS SWAG SI  FAR PLZ UR MSUIC TASTES IUHFJ IS AMAZINGUHJBWE UR RLLY SWAG THO TY FOR ADDIN US WE HOPE U HAVE A LOVELY DAY/NIGHT &lt;333</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=60070"><div><b>skdnskajsdj</b></div><img src="./MYSPACE_files/avatar(44).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 21:02</b></div><div><p>thx for the add, ur page is so aesthetic^^</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=67314"><div><b>ghosttedward</b></div><img src="./MYSPACE_files/avatar(45).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 20:37</b></div><div><p>thank you for the add, a pleasure to meet you; in love with your page </p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=2951"><div><b>zoe</b></div><img src="./MYSPACE_files/avatar(7).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 19:52</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="https://zoey.has-no-bra.in/8NibOF.png"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=36884"><div><b>severefever</b></div><img src="./MYSPACE_files/avatar(46).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 19:44</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/giphy.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=13451"><div><b>lucia</b></div><img src="./MYSPACE_files/avatar(12).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 17:09</b></div><div><p>i'm a chaos gamer but angel is a very solid demon. love ur page especially the p3 protag sillhouette. thank u for the nice comment on my page too</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=67287"><div><b>arvakr812</b></div><img src="./MYSPACE_files/avatar(47).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 16:14</b></div><div><p>UR PAGE IS SO SEXY OH MY GODDD<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/THX4THEADD.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=1962"><div><b>Tyler</b></div><img src="./MYSPACE_files/avatar(32).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 09:39</b></div><div><p>It’s all good because he is a cool Pokémon 👌🏻</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=1962"><div><b>Tyler</b></div><img src="./MYSPACE_files/avatar(32).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 09:34</b></div><div><p>I love all the blue a lot, but what’s with incinaroar </p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=67924"><div><b>bunchesofbudgies</b></div><img src="./MYSPACE_files/avatar(48).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 09:03</b></div><div><p>Thank you for helping me out a bit with my CSS by the way :^) Very much appreciate it!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68172"><div><b>Z3K3</b></div><img src="./MYSPACE_files/avatar(49).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 08:56</b></div><div><p>ty!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=68172"><div><b>Z3K3</b></div><img src="./MYSPACE_files/avatar(49).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 08:51</b></div><div><p>cool page</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=67677"><div><b>2xwag</b></div><img src="./MYSPACE_files/avatar(50).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 08:39</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/tenor.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=67924"><div><b>bunchesofbudgies</b></div><img src="./MYSPACE_files/avatar(48).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 08:21</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/231322f8cb84bcdf00319f0e116d4f12.jpg"></div> Blue is a very nice color :^)</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=42112"><div><b>4t4k3</b></div><img src="./MYSPACE_files/avatar(51).jpg"></a></td><td class="tableRight"><div><b class="date">13 Mar 2021, 22:03</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/final_5ff26612ee0059002fdeff13_961053.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=63874"><div><b>sexiestbitch2live</b></div><img src="./MYSPACE_files/avatar(52).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 00:04</b></div><div><p>omg ur page is so swag</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=49185"><div><b>ash.cant.sleep</b></div><img src="./MYSPACE_files/avatar(53).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 00:11</b></div><div><p>everything about your page is so cool omg love it &lt;333</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=764"><div><b>death_by_penis</b></div><img src="./MYSPACE_files/avatar(54).jpg"></a></td><td class="tableRight"><div><b class="date">14 Mar 2021, 03:32</b></div><div><p>Hello!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=46622"><div><b>20percnt_c00ler</b></div><img src="./MYSPACE_files/avatar(55).jpg"></a></td><td class="tableRight"><div><b class="date">13 Mar 2021, 20:20</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/oie_oie_glittersc31a624fbd50b25f.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=59918"><div><b>GoreMaster </b></div><img src="./MYSPACE_files/avatar(56).jpg"></a></td><td class="tableRight"><div><b class="date">13 Mar 2021, 19:42</b></div><div><p>Ee thx 4 the add! Your page is super cool!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=67559"><div><b>Slvt</b></div><img src="./MYSPACE_files/avatar(57).jpg"></a></td><td class="tableRight"><div><b class="date">13 Mar 2021, 19:33</b></div><div><p>ily</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=46970"><div><b>mars</b></div><img src="./MYSPACE_files/avatar(58).jpg"></a></td><td class="tableRight"><div><b class="date">13 Mar 2021, 15:31</b></div><div><p>a coolio page for a coolio person B)</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=22820"><div><b>pencil_victim</b></div><img src="./MYSPACE_files/avatar(59).jpg"></a></td><td class="tableRight"><div><b class="date">12 Mar 2021, 20:25</b></div><div><p>mmmm m mm m m m your page make me happy</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=65606"><div><b>pwincess &gt;_&lt;</b></div><img src="./MYSPACE_files/avatar(60).jpg"></a></td><td class="tableRight"><div><b class="date">11 Mar 2021, 21:24</b></div><div><p>pog pogchamp.</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=26337"><div><b>heyo.bird</b></div><img src="./MYSPACE_files/avatar(61).jpg"></a></td><td class="tableRight"><div><b class="date">10 Mar 2021, 11:10</b></div><div><p>:00 tysm for the add !! I luv ur page !!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=33581"><div><b>pjscraps</b></div><img src="./MYSPACE_files/avatar(62).jpg"></a></td><td class="tableRight"><div><b class="date">9 Mar 2021, 11:19</b></div><div><p>thnx 4 th3 add!!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=55486"><div><b>spacefrog</b></div><img src="./MYSPACE_files/avatar(63).jpg"></a></td><td class="tableRight"><div><b class="date">9 Mar 2021, 00:10</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/giphy(1).gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=64088"><div><b>Hisu</b></div><img src="./MYSPACE_files/avatar(64).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 08:34</b></div><div><p>cool profile!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=64088"><div><b>Hisu</b></div><img src="./MYSPACE_files/avatar(64).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 08:40</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/wvvc67e.jpeg"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=32110"><div><b>32110</b></div><img src="./MYSPACE_files/avatar(65).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 11:12</b></div><div><p>I'm absolutely in love with your page wth tysm for the add &lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=49229"><div><b>Jezeena</b></div><img src="./MYSPACE_files/avatar(66).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 11:42</b></div><div><p>ur page is so kewl.. thanks 4 da add &lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=49114"><div><b>chxvelvre</b></div><img src="./MYSPACE_files/avatar(67).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 07:40</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/vDnVBKZ.png"></div><br>
+i like ur page :D</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=29970"><div><b>yeonjun&lt;3</b></div><img src="./MYSPACE_files/avatar(68).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 05:53</b></div><div><p>pls ur page is so cool !!<br>
+<div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/f95daded2ebf2a5a57535b47c5631867.jpg"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=66600"><div><b>Lilith</b></div><img src="./MYSPACE_files/avatar(69).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 01:03</b></div><div><p>Thank 4 the add &lt;3 I like your blue roses :P &lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=62563"><div><b>sparkping</b></div><img src="./MYSPACE_files/avatar(70).jpg"></a></td><td class="tableRight"><div><b class="date">8 Mar 2021, 00:14</b></div><div><p>bestie is so swag &lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=1694"><div><b>neneyashiro</b></div><img src="./MYSPACE_files/avatar(71).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 22:47</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/SweetBunny.gif"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=42676"><div><b>blindingfuture</b></div><img src="./MYSPACE_files/avatar(72).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 22:37</b></div><div><p>as it should be. everyone, go read some marxist theory. /lh</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=42676"><div><b>blindingfuture</b></div><img src="./MYSPACE_files/avatar(72).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 22:32</b></div><div><p>thank you for the add, comrade. its unique, i like it.</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=66605"><div><b>Sava</b></div><img src="./MYSPACE_files/avatar(38).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 22:15</b></div><div><p>IM JEALOUS OF YOUR PROFILE NBVJDKS</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=47410"><div><b>xxpogxx</b></div><img src="./MYSPACE_files/avatar(73).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 21:33</b></div><div><p>thx for the add! i love ur page&lt;3</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=23965"><div><b>DISTORTION</b></div><img src="./MYSPACE_files/avatar(74).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 21:21</b></div><div><p>i suppose you don't need to,,, but i would appreciate your company,,,,,</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=23965"><div><b>DISTORTION</b></div><img src="./MYSPACE_files/avatar(74).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 21:06</b></div><div><p>thanks for the add,,, your page is really nice !! </p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=45485"><div><b>meletis</b></div><img src="./MYSPACE_files/avatar(75).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 20:49</b></div><div><p>I absolutely adore ur page!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=50295"><div><b>yue</b></div><img src="./MYSPACE_files/avatar(76).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 20:34</b></div><div><p>thanks so much for the add!&lt;33 ur page is so swag!!!</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=55469"><div><b>pr1nce</b></div><img src="./MYSPACE_files/avatar(77).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 20:08</b></div><div><p>i am really in love with this page...... tysm for the add~</p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=58047"><div><b>momsbasement</b></div><img src="./MYSPACE_files/avatar(78).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 18:52</b></div><div><p><div><img loading="lazy" style="max-width:100%;" src="./MYSPACE_files/b2c0baf229a99c5a8a8d140e46665db3.jpg"></div></p></div></td></tr><tr><td class="tableLeft"><a href="https://myspace.windows93.net/?id=13332"><div><b>demon fairy </b></div><img src="./MYSPACE_files/avatar(79).jpg"></a></td><td class="tableRight"><div><b class="date">7 Mar 2021, 18:19</b></div><div><p>Thanks for the add&lt;3<br>
+Your page is such a vibe</p></div></td></tr>			</tbody></table>
+			<div style="font-size:small;text-align:right;">(99/100)</div>		</div>
+	</div>
+	<div id="imgPreview"><img src="https://myspace.windows93.net/?id=66294"></div>
+	<div id="footer" class="box">
+<div>
+	<p>
+		<a href="https://myspace.windows93.net/about.php">About</a> <a href="https://myspace.windows93.net/help.php">Help</a> 
+		<a href="https://myspace.windows93.net/login.php">Login</a>		<br>© 1993-2026 <a style="text-decoration:none;" href="http://windows93.net/">Windows93.net</a>
+	</p>
+</div>	
+</div>	<script>
+		$( ".date" ).each(function( index ) {
+			var time =  timeConverter($( this ).text())
+		 	$( this ).text(time)
+		});
+		var time = Date.now()-parseInt($('#lastLogin').text())
+		if(time<900000||66294==1){
+			$('#online').show()
+		}
+		var time = new Date( parseInt($('#lastLogin').text()) )
+		var d = time.getDate();if (d<10) {d="0"+d};		
+		var m = time.getMonth()+1;if (m<10) {m="0"+m};
+		var y = time.getFullYear();
+		$('#lastLogin').text(	d+'/'+m+'/'+y	);
+	</script>
+	<script type="text/javascript" src="./MYSPACE_files/index.js.download"></script>
+	</div>
+
+</body></html>
